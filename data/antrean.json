@@ -1,0 +1,20 @@
+[
+  {"kunci":"fb0571fa-3008-447b-b872-4bb960bf0a8c","id":"TRX-20261203-0001","total":89000.0,"waktu":"03/12/2026 13:09","status":"Terkirim"},
+  {"kunci":"10449298-0f93-4c8a-a1d0-1ecb7c9c4fc1","id":"TRX-20261203-0002","total":91000.0,"waktu":"03/12/2026 13:11","status":"Terkirim"},
+  {"kunci":"1405ea62-6a37-4faf-8947-9b2c313d37df","id":"TRX-20261203-0003","total":86000.0,"waktu":"03/12/2026 13:11","status":"Terkirim"},
+  {"kunci":"57c57a1e-bb67-4f80-816f-42f2be4ff66a","id":"TRX-20261203-0005","total":33000.0,"waktu":"03/12/2026 13:36","status":"Terkirim"},
+  {"kunci":"1c3cd3fe-dd4c-4988-96e0-41c03847270b","id":"TRX-20261203-0006","total":38000.0,"waktu":"03/12/2026 14:43","status":"Terkirim"},
+  {"kunci":"79f245e4-6ca2-48b0-9752-7ee3480b8e7f","id":"TRX-20261203-0007","total":100000.0,"waktu":"03/12/2026 15:01","status":"Terkirim"},
+  {"kunci":"b50a0d11-aadb-4e65-ad72-0fc75d40275e","id":"TRX-20261203-0008","total":91000.0,"waktu":"03/12/2026 15:02","status":"Terkirim"},
+  {"kunci":"eea46800-019d-4b48-b416-dcb179ac9f91","id":"TRX-20261203-0009","total":100000.0,"waktu":"03/12/2026 15:06","status":"Terkirim"},
+  {"kunci":"bda5dcfe-417d-42f0-b3c4-eb5bbda9699c","id":"TRX-20261203-0010","total":99000.0,"waktu":"03/12/2026 15:06","status":"Terkirim"},
+  {"kunci":"361c56e5-8f2e-46c9-9c8b-43c15756b81b","id":"TRX-20261203-0011","total":142500.0,"waktu":"03/12/2026 15:08","status":"Terkirim"},
+  {"kunci":"5ebe0392-2eb4-4ce4-bd6c-a200602b98ee","id":"TRX-20261203-0013","total":31500.0,"waktu":"03/12/2026 15:26","status":"Terkirim"},
+  {"kunci":"5c93b3d9-fe38-4a62-8d6e-647e0e94dcbd","id":"TRX-20261203-0014","total":29000.0,"waktu":"03/12/2026 15:28","status":"Terkirim"},
+  {"kunci":"5ab7c099-761b-4a87-b177-10f2dbedf38a","id":"TRX-20261203-0015","total":4000.0,"waktu":"03/12/2026 15:31","status":"Terkirim"},
+  {"kunci":"f892c9ec-b30e-4d48-bffc-742f020d26ff","id":"TRX-20261203-0016","total":32500.0,"waktu":"03/12/2026 15:34","status":"Terkirim"},
+  {"kunci":"6caed6f5-2a7b-4446-a7b5-ee1b4bc7ca82","id":"TRX-20261204-0001","total":36000.0,"waktu":"04/12/2026 11:11","status":"Terkirim"},
+  {"kunci":"261917c8-fce6-4f24-9855-78112e862d4f","id":"TRX-20261204-0002","total":18000.0,"waktu":"04/12/2026 11:12","status":"Terkirim"},
+  {"kunci":"855ad8c8-d49b-489b-a98c-bc5f3c252b1c","id":"TRX-20261204-0003","total":113050.0,"waktu":"04/12/2026 11:18","status":"Terkirim"},
+  {"kunci":"75a5a40d-0d49-4a5f-a344-2a33c2ee7f80","id":"TRX-20261204-0004","total":100000.0,"waktu":"04/12/2026 11:20","status":"Terkirim"}
+]
